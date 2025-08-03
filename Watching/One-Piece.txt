@@ -1,1 +1,6 @@
 I have watched One-piece
+<<<<<<< Updated upstream
+=======
+
+I love Luffy and Zoro
+>>>>>>> Stashed changes
